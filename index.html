@@ -3,25 +3,61 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Simple AI Connect Demo by Raha</title>
+  <title>AI Connect Demo | Raha Mohammadzade</title>
   <style>
-    body { font-family: system-ui, sans-serif; max-width: 800px; margin: 40px auto; padding: 20px; line-height: 1.6; background: #f9fafb; }
-    h1 { color: #1f2937; }
-    .info { background: #e0f2fe; padding: 16px; border-radius: 8px; margin-bottom: 24px; }
+    :root { color-scheme: light; }
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      max-width: 720px;
+      margin: 48px auto;
+      padding: 0 20px 60px;
+      line-height: 1.65;
+      color: #111827;
+      background: #ffffff;
+    }
+    h1 { font-size: 1.75rem; margin-bottom: 8px; }
+    .subtitle { color: #4b5563; margin-top: 0; margin-bottom: 28px; }
+    .card {
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-radius: 12px;
+      padding: 20px;
+      margin-bottom: 32px;
+    }
+    .qa-note {
+      background: #fefce8;
+      border-left: 4px solid #eab308;
+      padding: 12px 16px;
+      border-radius: 0 8px 8px 0;
+      font-size: 0.95rem;
+      margin-top: 24px;
+    }
+    footer { margin-top: 48px; color: #6b7280; font-size: 0.875rem; }
+    a { color: #2563eb; }
   </style>
 </head>
 <body>
   <h1>Simple AI Connect Demo</h1>
-  <div class="info">
-    <p>This is a very simple demo page built with <strong>AI Connect</strong> by Raha Mohammadzade (QA Engineer applicant for TensorPass).</p>
-    <p>The chat below runs on <strong>your own AI account</strong> (ChatGPT, Claude, Gemini, etc.) through AI Wallet. The site does not pay for the answers.</p>
-    <p>To use it: Install the AI Wallet browser extension, connect an AI account, then chat below.</p>
+  <p class="subtitle">A small example page built while applying for the Release and Quality Engineer role at TensorPass.</p>
+
+  <div class="card">
+    <p><strong>What this shows:</strong> AI Connect lets a website add an AI chat that runs on the visitor’s own ChatGPT, Claude or Gemini account. The site does not need an API key and does not pay for the answers.</p>
+    <p>To try the chat below, install the <a href="https://chromewebstore.google.com/detail/ai-wallet/gkmgamdkmlidbjfmheeghkcjdofdafge" target="_blank">AI Wallet</a> browser extension and connect an AI account.</p>
   </div>
+
   <script src="https://cdn.jsdelivr.net/npm/@tensorpass/aiconnect-elements@0.1/dist/aiconnect-elements.js" defer></script>
-  <aiconnect-chat variant="inline" system="You are a helpful assistant on a simple demo page. Answer questions clearly and briefly."></aiconnect-chat>
-  <p style="margin-top: 40px; color: #6b7280; font-size: 0.9em;">
-    Built as part of the application process for Release and Quality Engineer at TensorPass.<br>
-    GitHub: <a href="https://github.com/RahaMohammadzade">github.com/RahaMohammadzade</a>
-  </p>
+  <aiconnect-chat 
+    variant="inline" 
+    system="You are a helpful assistant on a demo page for AI Connect. Answer clearly and concisely.">
+  </aiconnect-chat>
+
+  <div class="qa-note">
+    <strong>QA note:</strong> This demo is intentionally minimal so it is easy to review. Things I would test further in a real integration: connection states, free-answer flow, tool-call rendering, mobile layout, and basic accessibility (keyboard + screen reader).
+  </div>
+
+  <footer>
+    Built by Raha Mohammadzade · <a href="https://github.com/RahaMohammadzade">GitHub</a> · 
+    <a href="https://github.com/tensorpass/aiconnect">AI Connect</a>
+  </footer>
 </body>
 </html>
