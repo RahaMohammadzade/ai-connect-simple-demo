@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simple AI Connect Demo by Raha</title>
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 800px; margin: 40px auto; padding: 20px; line-height: 1.6; background: #f9fafb; }
+    h1 { color: #1f2937; }
+    .info { background: #e0f2fe; padding: 16px; border-radius: 8px; margin-bottom: 24px; }
+  </style>
+</head>
+<body>
+  <h1>Simple AI Connect Demo</h1>
+  <div class="info">
+    <p>This is a very simple demo page built with <strong>AI Connect</strong> by Raha Mohammadzade (QA Engineer applicant for TensorPass).</p>
+    <p>The chat below runs on <strong>your own AI account</strong> (ChatGPT, Claude, Gemini, etc.) through AI Wallet. The site does not pay for the answers.</p>
+    <p>To use it: Install the AI Wallet browser extension, connect an AI account, then chat below.</p>
+  </div>
+  <script src="https://cdn.jsdelivr.net/npm/@tensorpass/aiconnect-elements@0.1/dist/aiconnect-elements.js" defer></script>
+  <aiconnect-chat variant="inline" system="You are a helpful assistant on a simple demo page. Answer questions clearly and briefly."></aiconnect-chat>
+  <p style="margin-top: 40px; color: #6b7280; font-size: 0.9em;">
+    Built as part of the application process for Release and Quality Engineer at TensorPass.<br>
+    GitHub: <a href="https://github.com/RahaMohammadzade">github.com/RahaMohammadzade</a>
+  </p>
+</body>
+</html>
